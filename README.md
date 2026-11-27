@@ -1,3 +1,33 @@
+# 🍰 Sweet Workshop
+
+**Period:** May 2026  
+**Project Type & Role:** Group Project / Front-End Developer (Feedback Section Owner)  
+
+🔗 **Live Demo:** [Sweet Workshop Website](https://tony-kobs.github.io/sweet-deploy-team/)  
+💻 **Source Code:** [Original GitHub Repository](https://github.com/tony-kobs/sweet-deploy-team)  
+
+---
+
+### 📖 Project Idea & Description
+A responsive web application designed for a boutique confectionery store to showcase sweet products, manage orders, and gather customer feedback.
+
+### ✨ Functionality
+* Interactive catalog browsing with category filtering and pagination.
+* Dynamic modal windows for product details and custom orders.
+* Mobile-first fluid layout across all devices (mobile, tablet, desktop).
+* Fully functional dynamic customer feedback slider section.
+
+### 🛠 Technologies Used
+* **Core & Build:** JavaScript (ES6+), Vite, HTML5, CSS3
+* **Design & Collaboration:** UI/UX Figma, GitHub, Teamwork Tools
+
+### 🏆 Key Achievements
+* Personally developed and deployed the entire **customer feedback/reviews section** using vanilla JavaScript.
+* Optimized event listening and DOM manipulation, ensuring zero-lag transitions between client reviews.
+* Actively collaborated with a team of developers via Git to resolve merge conflicts swiftly.
+
+---
+
 # 🍰 Солодка Майстерня — Sweet Workshop
 
 > Інтерактивний каталог десертів з онлайн-замовленням
